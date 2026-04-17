@@ -1,0 +1,4 @@
+# Only track the install script
+*
+!.gitignore
+!install_wortschatz.ps1
